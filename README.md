@@ -1,0 +1,78 @@
+# Council Framework
+
+> **Status: preliminary private draft.** This package is being reviewed and
+> changed by its owner before any public release. No public license has been
+> chosen yet; see [LICENSE-STATUS.md](LICENSE-STATUS.md). All rights reserved
+> pending that decision.
+
+A lived-in operating system for a personal AI assistant: a small council of
+named lane agents, each with a clear domain, privacy boundaries between lanes,
+a main-chat router, a daily report rhythm, and a safe, reversible way to
+migrate an existing sprawl of side chats into lanes.
+
+This is not a prompt pack. It is a way of organizing long-running assistant
+work so that context accumulates in the right places, sensitive topics stay
+in their lanes, and the human remains the approver of anything consequential.
+
+## Who it is for
+
+- People whose assistant side chats have multiplied faster than their
+  organization of them.
+- People who want one place to ask ("the front porch") and specialist lanes
+  that hold depth behind it.
+- People who want privacy walls by design: for example, money, health, or
+  relationship details never crossing into a public-facing lane.
+
+## Rename freely
+
+Every role name in this package is a placeholder. Lanes are described by
+function — Router, Money lane, Body & habits lane, and so on — so you can
+keep the functions and choose names, voices, and flavors that fit your life.
+Nothing here depends on a particular cast.
+
+## Ten-minute quickstart
+
+1. Read [docs/concepts.md](docs/concepts.md) for the core ideas.
+2. Skim [docs/lane-directory.md](docs/lane-directory.md) and pick the lanes
+   that match your life. Start with fewer than you think you need.
+3. Read [docs/privacy-boundaries.md](docs/privacy-boundaries.md) and decide
+   what never crosses lanes in your setup.
+4. If you already have many side chats, follow the agent runbook in
+   [installer/INSTALL.md](installer/INSTALL.md): audit first (read-only),
+   plan in small bites, approve each batch, hand off before archiving, and
+   keep a rollback log.
+5. Seat each lane with [templates/lane-brief.md](templates/lane-brief.md)
+   and [templates/onboarding-questions.md](templates/onboarding-questions.md).
+
+## Safety promise
+
+- **Audit before change.** Migration starts read-only.
+- **Approval gates.** No bulk changes on a single yes; each batch is approved.
+- **Reversible only.** Rename, archive, and hand off — never delete chats or
+  memory during migration.
+- **No credentials.** The installer is an agent runbook, not code that touches
+  accounts. It never collects passwords or tokens.
+- **No external sends.** Migration never messages third parties or shares
+  your data outside your own assistant setup.
+- **Human approver.** Consequential actions — money movement, health or
+  legal steps, public posts — always need the owner's explicit approval.
+
+## Package map
+
+- `docs/` — concepts, lane directory, privacy boundaries, report rhythm,
+  gated memory, and the weekly build log habit.
+- `templates/` — lane brief, handoff packet, onboarding questions, and
+  council task templates.
+- `installer/` — the migration runbook, audit checklist, migration plan,
+  and rollback log templates.
+- `examples/fictional-household/` — a fully invented example. No real
+  people, accounts, or events.
+- `SECURITY.md` — scrubbing rules and what never to commit.
+- `CHANGELOG.md` — what changed in this package, and why.
+
+## Honest limits
+
+This is a personal system, shared in draft form. Assistant platforms evolve;
+date-stamp your assumptions and re-check behavior rather than assuming any
+feature works a particular way. A public package also invites support
+questions — decide your support appetite before publishing anything similar.
