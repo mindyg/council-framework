@@ -8,8 +8,8 @@ commercially, as long as you give appropriate credit, provide a link to
 the license, and indicate if changes were made.
 
 - License deed and legal code: https://creativecommons.org/licenses/by/4.0/
-- Suggested attribution: "Council Framework" by Mindy, licensed under
-  CC BY 4.0. Link back to the source repository when you adapt it.
+- Suggested attribution: "Council Framework" by Mindy Gerecke, licensed
+  under CC BY 4.0. Link back to the source repository when you adapt it.
 
 Status note: this repository is a preliminary private draft until its
 owner chooses to release it publicly. The CC BY 4.0 terms above apply to

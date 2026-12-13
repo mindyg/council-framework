@@ -95,5 +95,9 @@ part; the names are where the joy lives.
 
 This is a personal system, shared in draft form. Assistant platforms evolve;
 date-stamp your assumptions and re-check behavior rather than assuming any
-feature works a particular way. A public package also invites support
-questions — decide your support appetite before publishing anything similar.
+feature works a particular way.
+
+Shared as-is, with love. Issues are welcome — questions, adaptations,
+what worked and what didn't — and replies come as life allows. If you
+build on this, credit is appreciated and a link back helps others find
+the source.
