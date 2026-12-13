@@ -1,9 +1,9 @@
 # Council Framework
 
 > **Status: preliminary private draft.** This package is being reviewed and
-> changed by its owner before any public release. No public license has been
-> chosen yet; see [LICENSE-STATUS.md](LICENSE-STATUS.md). All rights reserved
-> pending that decision.
+> changed by its owner before any public release. Licensed under
+> CC BY 4.0 — use freely with credit; see
+> [LICENSE-STATUS.md](LICENSE-STATUS.md).
 
 A lived-in operating system for a personal AI assistant: a small council of
 named lane agents, each with a clear domain, privacy boundaries between lanes,

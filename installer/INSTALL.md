@@ -27,7 +27,11 @@ Report the inventory to the owner in small bites.
 Draft a migration plan from
 [migration-plan-template.md](migration-plan-template.md): proposed lanes,
 which chats merge, archive, or stay, privacy walls, and report rhythm.
-Start with fewer lanes than the full directory suggests.
+Start with the starter set from
+[../docs/lane-directory.md](../docs/lane-directory.md) — Router, Money,
+Life execution, one passion or project lane — not the full directory.
+Twin lanes (Operations+Strategy, Creative+Writing) are advanced splits
+for later, only if the friction is real.
 
 ## Stage 3 — Approval
 
@@ -53,12 +57,27 @@ before/after state.
 
 Seat one lane at a time: lane brief, onboarding questions, one small
 concrete deliverable. Establish cadence and escalation before launching
-projects.
+projects. After the starter set, growth runs through the Router's
+seat-spotting duty: it notices topics that keep recurring, suggests a
+seat with evidence, and the owner approves or declines. The council
+grows as topics earn seats, never all at once.
 
 ## Stage 7 — Verify
 
 The Router confirms each lane received its handoffs and boundaries. The
 owner spot-checks. Only then is the migration called done.
+
+## Pacing and platform limits
+
+This is a multi-session migration, not a single sitting. Audit in one
+session, plan in another, approve batches as the owner has attention for
+them. Small bites are the method, not a delay.
+
+Platforms differ. If yours lacks rename or archive for chats, adapt with
+titles, an index chat, or lane briefs that point to the right threads —
+never delete to compensate for a missing feature. Date-stamp platform
+assumptions in the migration plan and re-check behavior rather than
+assuming a feature works a particular way.
 
 ## Stop and roll back
 

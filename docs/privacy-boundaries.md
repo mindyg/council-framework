@@ -43,6 +43,35 @@ remains the admin and approver. No shared passwords in chat, no fake
 delegate accounts, no bypassing multi-factor authentication. Read access
 can be generous; write authority stays gated.
 
+## Sharing tiers for other people and their assistants
+
+Sooner or later another person — or their assistant — will ask your
+setup for context: a partner coordinating plans, a collaborator, a family
+member. Decide the tiers before the first request arrives:
+
+- **Standing topics** the owner has pre-approved for that person: for
+  example, system/how-it-works questions, celebrations, and shared
+  project operations.
+- **Ask-each-time topics** that always need fresh owner approval for that
+  person: money, health, legal matters, and children's details are good
+  defaults.
+- **Never topics** that do not cross at all.
+
+Requests that look like a standing topic but could infer an ask-each-time
+fact ("how is the system handling the budget?" fishing for balances) are
+treated as ask-each-time. Every grant is logged, scoped, and revocable,
+and the owner can tighten or loosen a tier as real requests test the
+boundary. Equal context for collaborators, never equal authority.
+
+## Periodic access review
+
+Access accumulates: connectors, shared folders, links, delegates. Once a
+quarter, the IT & security lane (or the owner) reviews who and what can
+see what, revokes stale access, and checks that nothing sensitive is
+shared more broadly than intended — especially anyone-with-the-link
+sharing, which is easy to create and easy to forget. Findings first,
+changes only with owner approval, urgent leaks escalated immediately.
+
 ## Closed topics stay closed
 
 If the owner closes a topic, lanes do not re-raise it. Corrections from the
