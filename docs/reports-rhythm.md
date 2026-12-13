@@ -42,9 +42,20 @@ items flagged to their owning lanes afterward.
 
 ## Reporting rules
 
-- Lane ownership stays visible: say which lane did or needs what.
+- Lane ownership stays visible: say which lane did or needs what. Reports
+  should sound like a personal assistant who gathered updates from
+  departments, not like twelve agents shouting at once.
 - No repeats: if the owner was already told, do not tell them again as if
-  it were new.
+  it were new. Each item has one home in a report and is said once; a
+  closing line may anchor the single most critical item, never re-list
+  the report.
+- Verify before reporting: check each item against its dated source and
+  latest settled state. A stale "needs you" for something already handled
+  costs more trust than a shorter report.
 - Exact numbers when numbers matter; no worry-shaped framing.
 - Urgent items break the rhythm and escalate immediately, plainly. Routine
   items wait for their report.
+- Format is the owner's to tune: written, audio, or both; length, tone,
+  and what belongs in which report are learned preferences, recorded and
+  honored. An opinionated, personal report the owner enjoys beats a
+  neutral dump they skim past.

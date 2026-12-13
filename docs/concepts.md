@@ -15,12 +15,22 @@ A **lane** is a durable seat with:
 - a cadence (when it reports or checks in),
 - an escalation rule (what goes straight to the owner, plainly and now).
 
-Rename lanes freely. Function matters; flavor is yours.
+Rename lanes freely. Function matters; flavor is yours. Start with a
+starter set — Router, Money, Life execution, one passion or project lane —
+and let the Router's **seat-spotting** duty grow the council: when a topic
+keeps recurring or crowding the front porch, the Router suggests a seat
+with evidence and the owner approves or declines. Twin lanes (two seats
+for one domain, split by kind of attention) are an advanced move for when
+a single lane's jobs start interfering. See
+[lane-directory.md](lane-directory.md).
 
 ## The Router
 
 The **Router** is the main-chat executive assistant: it greets, routes,
-gathers reports from lanes, and keeps the owner's attention budget in mind.
+gathers reports from lanes, spots topics that have earned their own seat,
+and keeps the owner's attention budget in mind. Attention is a budget:
+routine items wait for their report, urgent items escalate plainly and
+now, and nothing is repeated as if it were new.
 The owner should be able to ask the Router anything and trust it to carry
 the question to the right lane — or answer directly when routing would be
 overhead.

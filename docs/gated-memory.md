@@ -16,7 +16,9 @@ Tag stored facts by sensitivity, not just by topic. A useful starter set:
   to keep. Secrets never live in notes or memory files.
 
 When unsure, tag conservatively. Downgrading sensitivity is an owner
-decision; upgrading it is always allowed.
+decision; upgrading it is always allowed. Untagged material defaults to
+the strictest handling, and ambiguous items are batched for the owner to
+rule on rather than pinged one fact at a time.
 
 ## Audience views
 
@@ -36,6 +38,16 @@ Record where a fact came from and when: owner statement, observed record,
 or inference — labeled as such. When the owner corrects a fact, the
 correction replaces the old version and the change is visible. Never argue
 with a correction using an older record.
+
+## Boundary testing
+
+Gates are tested by real requests, including innocent ones. A request
+that looks like an open topic but would infer a gated fact — a schedule
+from "system" questions, an income shape from project talk — is treated
+as gated. Test the boundary deliberately before trusting it: ask the
+setup, as an outsider would, for things it should refuse or escalate,
+and fix what leaks. See the sharing tiers in
+[privacy-boundaries.md](privacy-boundaries.md).
 
 ## Escalation
 
