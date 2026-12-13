@@ -15,5 +15,12 @@ that feeds it.
 - Installer runbook added: read-only audit, staged migration plan, approval
   gates, handoffs before archiving, and rollback logging.
 - Fully fictional example household added.
-- Security and scrubbing rules added. License decision intentionally left
-  open for the owner.
+- Security and scrubbing rules added.
+- Review pass: origin story and flavor-preserving placeholders, starter
+  set with Router seat-spotting, twin lanes as advanced splits, sharing
+  tiers and periodic access review, installer pacing and platform limits.
+- License chosen: CC BY 4.0, use freely with credit.
+- Comparative borrowing pass, concepts in our own words with credit (see
+  CREDITS.md): approval tickets, silence-as-failure, numbered decision
+  queues, memory fidelity sampling, START_HERE entry point, lane task
+  starters, chat hygiene habits, and model sovereignty framing.

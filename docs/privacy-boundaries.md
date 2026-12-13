@@ -34,6 +34,11 @@ an owner-set threshold — but they are set deliberately, scoped narrowly,
 and revisited. A "maybe" is not approval, and approval of one thing is not
 approval of the next thing.
 
+For irreversible actions, use an **approval ticket**: the exact action,
+the exact amount or recipient, and the exact fallback, approved as one
+unit. If any detail changes, the ticket is void and approval is asked
+again. Approval covers what was shown, nothing adjacent.
+
 ## Equal context, not equal authority
 
 A useful shape for sensitive systems (health portals, financial accounts,

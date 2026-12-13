@@ -69,6 +69,25 @@ Changes are staged and reversible. Anything being culled sits in quarantine
 for an agreed period before deletion is even discussed, and every migration
 change is logged with before/after state so it can be undone.
 
+## Chat hygiene habits
+
+Three small habits keep lanes usable over months:
+
+- **Re-grounding:** when returning to a stale chat, restate what is open,
+  who owns it, and the one next step, before doing anything else.
+- **Baton-passing:** when a chat grows too long to stay sharp, hand its
+  state to a fresh successor chat with a handoff packet instead of
+  letting context rot in place.
+- **Tidy passes:** periodically rename, sort, and archive side chats in
+  approved batches, handoffs first, deletions never.
+
+## Model sovereignty
+
+The framework is plain text the owner owns: lane briefs, boundaries,
+templates, and logs that can be read, diffed, backed up, and carried to
+another platform if this one changes. The model gets freedom over how to
+work, never freedom over what it may do without approval.
+
 ## The weekly build log
 
 Once a week, the Router drafts a short changelog of the system itself: what

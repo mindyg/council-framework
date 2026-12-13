@@ -14,4 +14,6 @@ Copy this file per lane seat and fill it in with the owner. Rename freely.
 - **Escalation:** <what goes straight to the owner, plainly and now>
 - **Handoffs:** <which lanes it hands to or receives from, via packets>
 - **First deliverable:** <one small concrete thing to start>
+- **Task starters:** <three ready-made first jobs for this lane, so a new
+  seat is useful on day one instead of waiting to be invented>
 - **Parked:** <threads intentionally held until the owner returns>

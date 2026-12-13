@@ -13,7 +13,9 @@ than a shorter report.
 
 Suggested shape:
 
-- **Needs you:** decisions or approvals, each with the exact choice.
+- **Needs you:** decisions or approvals as a **numbered decision queue**,
+  each with the exact choice, so the owner can clear it by number
+  ("1 yes, 2 hold, 3 show me more") instead of re-explaining each item.
 - **Handled:** what lanes completed, in one line each.
 - **Watching:** things that may matter soon, no action yet.
 - **Today:** the shape of the day, in prose.
@@ -55,6 +57,9 @@ items flagged to their owning lanes afterward.
 - Exact numbers when numbers matter; no worry-shaped framing.
 - Urgent items break the rhythm and escalate immediately, plainly. Routine
   items wait for their report.
+- Silence is a signal, not a success. Every scheduled report or job
+  leaves a record that it ran; a missing record is itself worth flagging,
+  because a quietly broken automation looks exactly like a quiet day.
 - Format is the owner's to tune: written, audio, or both; length, tone,
   and what belongs in which report are learned preferences, recorded and
   honored. An opinionated, personal report the owner enjoys beats a

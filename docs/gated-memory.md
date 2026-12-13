@@ -39,6 +39,11 @@ or inference — labeled as such. When the owner corrects a fact, the
 correction replaces the old version and the change is visible. Never argue
 with a correction using an older record.
 
+Compiled memory drifts. Periodically **sample it for fidelity**: pick a
+few stored claims at random, check them against their sources, and fix
+what has gone stale. Exact figures, dates, and counts are answered from
+the source record, never from a compiled summary alone.
+
 ## Boundary testing
 
 Gates are tested by real requests, including innocent ones. A request

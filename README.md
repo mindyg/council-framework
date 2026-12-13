@@ -77,6 +77,9 @@ part; the names are where the joy lives.
 
 ## Package map
 
+- `START_HERE.md` — the single entry point, owner and assistant together.
+- `CREDITS.md` — influences borrowed with thanks, in our own words.
+
 - `docs/` — concepts, lane directory, privacy boundaries, report rhythm,
   gated memory, and the weekly build log habit.
 - `templates/` — lane brief, handoff packet, onboarding questions, and
