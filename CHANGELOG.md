@@ -5,7 +5,7 @@ changed and why, in generic terms only — no personal detail belongs in this
 file. See [docs/weekly-build-log.md](docs/weekly-build-log.md) for the habit
 that feeds it.
 
-## Unreleased — preliminary private draft
+## v0.1.0 — first public release
 
 - Initial private draft of the framework package: concepts, generic lane
   directory, privacy boundaries, report rhythm, gated memory, and weekly

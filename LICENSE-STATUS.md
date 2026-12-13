@@ -11,7 +11,5 @@ the license, and indicate if changes were made.
 - Suggested attribution: "Council Framework" by Mindy Gerecke, licensed
   under CC BY 4.0. Link back to the source repository when you adapt it.
 
-Status note: this repository is a preliminary private draft until its
-owner chooses to release it publicly. The CC BY 4.0 terms above apply to
-the material as released; private drafts shared for review are not a
-public release.
+First released publicly as v0.1.0. The CC BY 4.0 terms above apply to
+the material in this repository.
