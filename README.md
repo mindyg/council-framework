@@ -14,6 +14,13 @@ This is not a prompt pack. It is a way of organizing long-running assistant
 work so that context accumulates in the right places, sensitive topics stay
 in their lanes, and the human remains the approver of anything consequential.
 
+It grew out of one person's real, crowded life: running a small business,
+raising teenagers, and rebuilding routines during a major life transition,
+with an assistant whose side chats had multiplied faster than anyone could
+organize them. The framework is what turned that sprawl into a council —
+named lanes with jobs, boundaries, and a rhythm — instead of a pile of
+threads nobody could find again.
+
 ## Who it is for
 
 - People whose assistant side chats have multiplied faster than their
@@ -23,18 +30,29 @@ in their lanes, and the human remains the approver of anything consequential.
 - People who want privacy walls by design: for example, money, health, or
   relationship details never crossing into a public-facing lane.
 
-## Rename freely
+## Placeholders, with flavor
 
 Every role name in this package is a placeholder. Lanes are described by
 function — Router, Money lane, Body & habits lane, and so on — so you can
 keep the functions and choose names, voices, and flavors that fit your life.
 Nothing here depends on a particular cast.
 
+But do give them flavor. A lane with a name, a voice, and a bit of
+personality is easier to remember, easier to talk to, and easier to keep
+separate from its neighbors than "the finance chat." The placeholders are
+scaffolding, not a dress code: rename freely, invent a cast that delights
+you, and let each lane sound like itself. The boundaries are the serious
+part; the names are where the joy lives.
+
 ## Ten-minute quickstart
 
 1. Read [docs/concepts.md](docs/concepts.md) for the core ideas.
-2. Skim [docs/lane-directory.md](docs/lane-directory.md) and pick the lanes
-   that match your life. Start with fewer than you think you need.
+2. Skim [docs/lane-directory.md](docs/lane-directory.md) and start with the
+   starter set: a Router, a Money lane, a Life execution lane, and one
+   lane for a passion or project. The Router's job includes spotting
+   topics that keep recurring and suggesting when one has earned its own
+   seat — you approve, it seats. Grow the council as topics earn it, not
+   all at once.
 3. Read [docs/privacy-boundaries.md](docs/privacy-boundaries.md) and decide
    what never crosses lanes in your setup.
 4. If you already have many side chats, follow the agent runbook in

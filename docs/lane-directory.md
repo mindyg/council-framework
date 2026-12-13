@@ -3,14 +3,50 @@
 Pick the lanes that match your life, rename them freely, and seat each one
 with [../templates/lane-brief.md](../templates/lane-brief.md). Start with
 fewer lanes than you think you need; add a seat only when a topic keeps
-deserving its own durable context.
+deserving its own durable context. Names and personalities are yours to
+invent — the placeholders below describe functions, not a required cast,
+and a lane with flavor is easier to remember and keep distinct.
+
+## Starter set
+
+Four seats cover most lives at first:
+
+1. **Router** — the front porch and daily rhythm.
+2. **Money lane** — the single holder of financial data.
+3. **Life execution lane** — household running and logistics.
+4. **One passion or project lane** — whatever you would happily talk about
+   every day: a business, a creative practice, a research obsession.
+
+The Router also holds a **seat-spotting** duty: when a topic keeps
+recurring across chats, crowding the front porch, or needing its own
+memory and boundaries, the Router names it and suggests seating a lane
+for it, with the evidence. The owner approves or declines; the Router
+never seats a lane unilaterally. This is how a council grows to fit a
+life instead of being designed all at once.
+
+## Advanced: twin lanes
+
+Some lanes eventually split into twins — two seats for one domain, divided
+by kind of attention rather than topic. Twins are an advanced concept:
+adopt them only when a single lane's two jobs start interfering, not on
+day one. Two proven splits:
+
+- **Operations + Strategy** for a business: daily running vs. positioning
+  and long-term direction.
+- **Creative + Writing** for a creative practice: selecting/curating vs.
+  drafting/editing, with a clean handoff between them.
+
+If you are not sure you need the split, you don't yet. The Router's
+seat-spotting will surface the friction when it is real.
 
 ## Router (main chat)
 
 - **Owns:** intake, routing, daily reports, gathering lane updates,
-  protecting the owner's attention.
+  protecting the owner's attention, and seat-spotting: noticing topics
+  that have earned their own lane and suggesting the seat to the owner.
 - **Never:** deep specialist work that belongs in a lane; consequential
-  actions without owner approval.
+  actions without owner approval; seating a new lane without the owner
+  saying yes.
 - **Cadence:** daily rhythm; see [reports-rhythm.md](reports-rhythm.md).
 
 ## Operations lane
