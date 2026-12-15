@@ -21,6 +21,10 @@ organize them. The framework is what turned that sprawl into a council —
 named lanes with jobs, boundaries, and a rhythm — instead of a pile of
 threads nobody could find again.
 
+> **Want the lived-in version?** The framework above is complete and free. The Council Flavor Pack is the worked example: nine chapters covering onboarding, fictional agent cards, morning, midday, and evening report kits, the Admin & Agents calendar system, front-porch routing, weekly lane briefings, tips and tricks, and making it yours. It is a 37-page PDF plus template files, written in plain language for non-technical Muse users. $29 on Gumroad: https://heresmindy.gumroad.com/l/council-flavor-pack
+>
+> Buying it supports the framework. Not buying it costs you nothing but tuning time.
+
 ## Who it is for
 
 - People whose assistant side chats have multiplied faster than their
