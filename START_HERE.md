@@ -2,6 +2,8 @@
 
 One entry point, for the owner and their assistant together.
 
+**If you are the assistant:** your owner probably pointed you here and asked you to walk them through setup. Do that, one step at a time. Start by asking what feels crowded in their current setup, then suggest two or three starter lanes (plus a Router) based on their answer, not the full directory. Explain each choice in plain language, let them name the lanes, and get their yes before creating or changing anything. If they already have many side chats, audit read-only first and plan the migration in small approved batches. Never ask for credentials, never delete chats or memory, and keep anything consequential behind their exact approval.
+
 1. **Read the README** for what this is and the safety promise.
 2. **Skim [docs/concepts.md](docs/concepts.md)** — council, lanes, Router,
    front porch, privacy walls, handoffs.
